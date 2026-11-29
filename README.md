@@ -26,6 +26,8 @@
 | 2026-11-27 | 自媒体 | [denizsafak/abogen](https://github.com/denizsafak/abogen) | 6,285 |
 | 2026-11-28 | 跨境电商 | [knadh/listmonk](https://github.com/knadh/listmonk) | 24,488 |
 | 2026-11-28 | 自媒体 | [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | 55,947 |
+| 2026-11-29 | 跨境电商 | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 22,072 |
+| 2026-11-29 | 自媒体 | [langgenius/dify](https://github.com/langgenius/dify) | 162,068 |
 
 ## 目录结构
 
