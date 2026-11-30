@@ -28,6 +28,8 @@
 | 2026-11-28 | 自媒体 | [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | 55,947 |
 | 2026-11-29 | 跨境电商 | [matomo-org/matomo](https://github.com/matomo-org/matomo) | 22,072 |
 | 2026-11-29 | 自媒体 | [langgenius/dify](https://github.com/langgenius/dify) | 162,068 |
+| 2026-11-30 | 跨境电商 | [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | 17,883 |
+| 2026-11-30 | 自媒体 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 42,676 |
 
 ## 目录结构
 
