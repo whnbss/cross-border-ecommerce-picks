@@ -30,6 +30,8 @@
 | 2026-11-29 | 自媒体 | [langgenius/dify](https://github.com/langgenius/dify) | 162,068 |
 | 2026-11-30 | 跨境电商 | [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | 17,883 |
 | 2026-11-30 | 自媒体 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 42,676 |
+| 2026-12-01 | 跨境电商 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | 25,807 |
+| 2026-12-01 | 自媒体 | [owncast/owncast](https://github.com/owncast/owncast) | 11,710 |
 
 ## 目录结构
 
