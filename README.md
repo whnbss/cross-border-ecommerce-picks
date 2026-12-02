@@ -32,6 +32,8 @@
 | 2026-11-30 | 自媒体 | [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 42,676 |
 | 2026-12-01 | 跨境电商 | [activepieces/activepieces](https://github.com/activepieces/activepieces) | 25,807 |
 | 2026-12-01 | 自媒体 | [owncast/owncast](https://github.com/owncast/owncast) | 11,710 |
+| 2026-12-02 | 跨境电商 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 88,312 |
+| 2026-12-02 | 自媒体 | [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) | 6,967 |
 
 ## 目录结构
 
