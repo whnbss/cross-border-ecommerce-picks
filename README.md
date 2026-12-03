@@ -34,6 +34,8 @@
 | 2026-12-01 | 自媒体 | [owncast/owncast](https://github.com/owncast/owncast) | 11,710 |
 | 2026-12-02 | 跨境电商 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 88,312 |
 | 2026-12-02 | 自媒体 | [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) | 6,967 |
+| 2026-12-03 | 跨境电商 | [docling-project/docling](https://github.com/docling-project/docling) | 71,352 |
+| 2026-12-03 | 自媒体 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | 43,264 |
 
 ## 目录结构
 
