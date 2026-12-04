@@ -36,6 +36,8 @@
 | 2026-12-02 | 自媒体 | [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) | 6,967 |
 | 2026-12-03 | 跨境电商 | [docling-project/docling](https://github.com/docling-project/docling) | 71,352 |
 | 2026-12-03 | 自媒体 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | 43,264 |
+| 2026-12-04 | 跨境电商 | [pimcore/pimcore](https://github.com/pimcore/pimcore) | 3,893 |
+| 2026-12-04 | 自媒体 | [penpot/penpot](https://github.com/penpot/penpot) | 63,127 |
 
 ## 目录结构
 
