@@ -38,6 +38,8 @@
 | 2026-12-03 | 自媒体 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | 43,264 |
 | 2026-12-04 | 跨境电商 | [pimcore/pimcore](https://github.com/pimcore/pimcore) | 3,893 |
 | 2026-12-04 | 自媒体 | [penpot/penpot](https://github.com/penpot/penpot) | 63,127 |
+| 2026-12-05 | 跨境电商 | [metabase/metabase](https://github.com/metabase/metabase) | 50,795 |
+| 2026-12-05 | 自媒体 | [dubinc/dub.link](https://github.com/dubinc/dub.link) | 25,254 |
 
 ## 目录结构
 
