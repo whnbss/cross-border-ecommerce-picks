@@ -40,6 +40,8 @@
 | 2026-12-04 | 自媒体 | [penpot/penpot](https://github.com/penpot/penpot) | 63,127 |
 | 2026-12-05 | 跨境电商 | [metabase/metabase](https://github.com/metabase/metabase) | 50,795 |
 | 2026-12-05 | 自媒体 | [dubinc/dub.link](https://github.com/dubinc/dub.link) | 25,254 |
+| 2026-12-06 | 跨境电商 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | 61,920 |
+| 2026-12-06 | 自媒体 | [doocs/md](https://github.com/doocs/md) | 13,587 |
 
 ## 目录结构
 
