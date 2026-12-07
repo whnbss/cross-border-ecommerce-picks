@@ -42,6 +42,8 @@
 | 2026-12-05 | 自媒体 | [dubinc/dub.link](https://github.com/dubinc/dub.link) | 25,254 |
 | 2026-12-06 | 跨境电商 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | 61,920 |
 | 2026-12-06 | 自媒体 | [doocs/md](https://github.com/doocs/md) | 13,587 |
+| 2026-12-07 | 跨境电商 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | 19,254 |
+| 2026-12-07 | 自媒体 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 213,438 |
 
 ## 目录结构
 
