@@ -44,6 +44,8 @@
 | 2026-12-06 | 自媒体 | [doocs/md](https://github.com/doocs/md) | 13,587 |
 | 2026-12-07 | 跨境电商 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | 19,254 |
 | 2026-12-07 | 自媒体 | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | 213,438 |
+| 2026-12-08 | 跨境电商 | [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) | 12,795 |
+| 2026-12-08 | 自媒体 | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 55,976 |
 
 ## 目录结构
 
