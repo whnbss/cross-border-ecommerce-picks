@@ -48,6 +48,8 @@
 | 2026-12-08 | 自媒体 | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 55,976 |
 | 2026-12-09 | 跨境电商 | [mautic/mautic](https://github.com/mautic/mautic) | 11,186 |
 | 2026-12-09 | 自媒体 | [Stability-AI/stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | 3,925 |
+| 2026-12-10 | 跨境电商 | [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) | 10,706 |
+| 2026-12-10 | 自媒体 | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | 15,271 |
 
 ## 目录结构
 
