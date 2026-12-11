@@ -50,6 +50,8 @@
 | 2026-12-09 | 自媒体 | [Stability-AI/stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | 3,925 |
 | 2026-12-10 | 跨境电商 | [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) | 10,706 |
 | 2026-12-10 | 自媒体 | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | 15,271 |
+| 2026-12-11 | 跨境电商 | [towfiqi/serpbear](https://github.com/towfiqi/serpbear) | 2,208 |
+| 2026-12-11 | 自媒体 | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | 6,379 |
 
 ## 目录结构
 
