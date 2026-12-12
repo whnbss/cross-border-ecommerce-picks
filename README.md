@@ -52,6 +52,8 @@
 | 2026-12-10 | 自媒体 | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | 15,271 |
 | 2026-12-11 | 跨境电商 | [towfiqi/serpbear](https://github.com/towfiqi/serpbear) | 2,208 |
 | 2026-12-11 | 自媒体 | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | 6,379 |
+| 2026-12-12 | 跨境电商 | [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | 7,957 |
+| 2026-12-12 | 自媒体 | [upscayl/upscayl](https://github.com/upscayl/upscayl) | 54,154 |
 
 ## 目录结构
 
