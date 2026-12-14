@@ -56,6 +56,8 @@
 | 2026-12-12 | 自媒体 | [upscayl/upscayl](https://github.com/upscayl/upscayl) | 54,154 |
 | 2026-12-13 | 跨境电商 | [Shopify/dawn](https://github.com/Shopify/dawn) | 3,118 |
 | 2026-12-13 | 自媒体 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 79,028 |
+| 2026-12-14 | 跨境电商 | [devlikeapro/waha](https://github.com/devlikeapro/waha) | 8,077 |
+| 2026-12-14 | 自媒体 | [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) | 25,359 |
 
 ## 目录结构
 
