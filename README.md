@@ -58,6 +58,8 @@
 | 2026-12-13 | 自媒体 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | 79,028 |
 | 2026-12-14 | 跨境电商 | [devlikeapro/waha](https://github.com/devlikeapro/waha) | 8,077 |
 | 2026-12-14 | 自媒体 | [HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) | 25,359 |
+| 2026-12-15 | 跨境电商 | [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce) | 10,636 |
+| 2026-12-15 | 自媒体 | [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | 27,885 |
 
 ## 目录结构
 
