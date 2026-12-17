@@ -62,6 +62,8 @@
 | 2026-12-15 | 自媒体 | [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | 27,885 |
 | 2026-12-16 | 跨境电商 | [shopware/shopware](https://github.com/shopware/shopware) | 3,487 |
 | 2026-12-16 | 自媒体 | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,409 |
+| 2026-12-17 | 跨境电商 | [zammad/zammad](https://github.com/zammad/zammad) | 6,200 |
+| 2026-12-17 | 自媒体 | [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29,360 |
 
 ## 目录结构
 
