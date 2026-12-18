@@ -64,6 +64,8 @@
 | 2026-12-16 | 自媒体 | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 64,409 |
 | 2026-12-17 | 跨境电商 | [zammad/zammad](https://github.com/zammad/zammad) | 6,200 |
 | 2026-12-17 | 自媒体 | [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29,360 |
+| 2026-12-18 | 跨境电商 | [nopSolutions/nopCommerce](https://github.com/nopSolutions/nopCommerce) | 10,195 |
+| 2026-12-18 | 自媒体 | [audacity/audacity](https://github.com/audacity/audacity) | 19,364 |
 
 ## 目录结构
 
