@@ -66,6 +66,8 @@
 | 2026-12-17 | 自媒体 | [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) | 29,360 |
 | 2026-12-18 | 跨境电商 | [nopSolutions/nopCommerce](https://github.com/nopSolutions/nopCommerce) | 10,195 |
 | 2026-12-18 | 自媒体 | [audacity/audacity](https://github.com/audacity/audacity) | 19,364 |
+| 2026-12-19 | 跨境电商 | [spree/spree](https://github.com/spree/spree) | 15,900 |
+| 2026-12-19 | 自媒体 | [immich-app/immich](https://github.com/immich-app/immich) | 121,716 |
 
 ## 目录结构
 
