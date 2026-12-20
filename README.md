@@ -68,6 +68,8 @@
 | 2026-12-18 | 自媒体 | [audacity/audacity](https://github.com/audacity/audacity) | 19,364 |
 | 2026-12-19 | 跨境电商 | [spree/spree](https://github.com/spree/spree) | 15,900 |
 | 2026-12-19 | 自媒体 | [immich-app/immich](https://github.com/immich-app/immich) | 121,716 |
+| 2026-12-20 | 跨境电商 | [aimeos/aimeos](https://github.com/aimeos/aimeos) | 5,481 |
+| 2026-12-20 | 自媒体 | [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | 20,858 |
 
 ## 目录结构
 
