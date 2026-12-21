@@ -70,6 +70,8 @@
 | 2026-12-19 | 自媒体 | [immich-app/immich](https://github.com/immich-app/immich) | 121,716 |
 | 2026-12-20 | 跨境电商 | [aimeos/aimeos](https://github.com/aimeos/aimeos) | 5,481 |
 | 2026-12-20 | 自媒体 | [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | 20,858 |
+| 2026-12-21 | 跨境电商 | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | 21,439 |
+| 2026-12-21 | 自媒体 | [index-tts/index-tts](https://github.com/index-tts/index-tts) | 25,618 |
 
 ## 目录结构
 
