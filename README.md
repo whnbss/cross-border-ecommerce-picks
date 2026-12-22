@@ -72,6 +72,8 @@
 | 2026-12-20 | 自媒体 | [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | 20,858 |
 | 2026-12-21 | 跨境电商 | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | 21,439 |
 | 2026-12-21 | 自媒体 | [index-tts/index-tts](https://github.com/index-tts/index-tts) | 25,618 |
+| 2026-12-22 | 跨境电商 | [Shopify/hydrogen](https://github.com/Shopify/hydrogen) | 2,195 |
+| 2026-12-22 | 自媒体 | [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | 20,409 |
 
 ## 目录结构
 
