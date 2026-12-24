@@ -76,6 +76,8 @@
 | 2026-12-22 | 自媒体 | [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | 20,409 |
 | 2026-12-23 | 跨境电商 | [growthbook/growthbook](https://github.com/growthbook/growthbook) | 8,740 |
 | 2026-12-23 | 自媒体 | [danielmiessler/fabric](https://github.com/danielmiessler/fabric) | 45,009 |
+| 2026-12-24 | 跨境电商 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 223,431 |
+| 2026-12-24 | 自媒体 | [m-bain/whisperX](https://github.com/m-bain/whisperX) | 27,102 |
 
 ## 目录结构
 
