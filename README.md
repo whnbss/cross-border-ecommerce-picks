@@ -78,6 +78,8 @@
 | 2026-12-23 | 自媒体 | [danielmiessler/fabric](https://github.com/danielmiessler/fabric) | 45,009 |
 | 2026-12-24 | 跨境电商 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 223,431 |
 | 2026-12-24 | 自媒体 | [m-bain/whisperX](https://github.com/m-bain/whisperX) | 27,102 |
+| 2026-12-25 | 跨境电商 | [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | 19,228 |
+| 2026-12-25 | 自媒体 | [vercel/satori](https://github.com/vercel/satori) | 14,322 |
 
 ## 目录结构
 
