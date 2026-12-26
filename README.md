@@ -80,6 +80,8 @@
 | 2026-12-24 | 自媒体 | [m-bain/whisperX](https://github.com/m-bain/whisperX) | 27,102 |
 | 2026-12-25 | 跨境电商 | [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | 19,228 |
 | 2026-12-25 | 自媒体 | [vercel/satori](https://github.com/vercel/satori) | 14,322 |
+| 2026-12-26 | 跨境电商 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 94,937 |
+| 2026-12-26 | 自媒体 | [ollama/ollama](https://github.com/ollama/ollama) | 191,386 |
 
 ## 目录结构
 
