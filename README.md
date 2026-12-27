@@ -82,6 +82,8 @@
 | 2026-12-25 | 自媒体 | [vercel/satori](https://github.com/vercel/satori) | 14,322 |
 | 2026-12-26 | 跨境电商 | [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 94,937 |
 | 2026-12-26 | 自媒体 | [ollama/ollama](https://github.com/ollama/ollama) | 191,386 |
+| 2026-12-27 | 跨境电商 | [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) | 14,698 |
+| 2026-12-27 | 自媒体 | [typst/typst](https://github.com/typst/typst) | 58,091 |
 
 ## 目录结构
 
