@@ -84,6 +84,8 @@
 | 2026-12-26 | 自媒体 | [ollama/ollama](https://github.com/ollama/ollama) | 191,386 |
 | 2026-12-27 | 跨境电商 | [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) | 14,698 |
 | 2026-12-27 | 自媒体 | [typst/typst](https://github.com/typst/typst) | 58,091 |
+| 2026-12-28 | 跨境电商 | [teableio/teable](https://github.com/teableio/teable) | 22,136 |
+| 2026-12-28 | 自媒体 | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 38,686 |
 
 ## 目录结构
 
