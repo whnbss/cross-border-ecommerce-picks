@@ -86,6 +86,8 @@
 | 2026-12-27 | 自媒体 | [typst/typst](https://github.com/typst/typst) | 58,091 |
 | 2026-12-28 | 跨境电商 | [teableio/teable](https://github.com/teableio/teable) | 22,136 |
 | 2026-12-28 | 自媒体 | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 38,686 |
+| 2026-12-29 | 跨境电商 | [makeplane/plane](https://github.com/makeplane/plane) | 64,773 |
+| 2026-12-29 | 自媒体 | [resend/react-email](https://github.com/resend/react-email) | 20,103 |
 
 ## 目录结构
 
