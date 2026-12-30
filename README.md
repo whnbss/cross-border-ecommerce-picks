@@ -88,6 +88,8 @@
 | 2026-12-28 | 自媒体 | [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 38,686 |
 | 2026-12-29 | 跨境电商 | [makeplane/plane](https://github.com/makeplane/plane) | 64,773 |
 | 2026-12-29 | 自媒体 | [resend/react-email](https://github.com/resend/react-email) | 20,103 |
+| 2026-12-30 | 跨境电商 | [documenso/documenso](https://github.com/documenso/documenso) | 16,219 |
+| 2026-12-30 | 自媒体 | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 48,730 |
 
 ## 目录结构
 
