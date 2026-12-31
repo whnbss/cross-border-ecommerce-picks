@@ -90,6 +90,8 @@
 | 2026-12-29 | 自媒体 | [resend/react-email](https://github.com/resend/react-email) | 20,103 |
 | 2026-12-30 | 跨境电商 | [documenso/documenso](https://github.com/documenso/documenso) | 16,219 |
 | 2026-12-30 | 自媒体 | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 48,730 |
+| 2026-12-31 | 跨境电商 | [netdata/netdata](https://github.com/netdata/netdata) | 82,082 |
+| 2026-12-31 | 自媒体 | [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot) | 12,575 |
 
 ## 目录结构
 
