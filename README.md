@@ -94,6 +94,8 @@
 | 2026-12-31 | 自媒体 | [elebumm/RedditVideoMakerBot](https://github.com/elebumm/RedditVideoMakerBot) | 12,575 |
 | 2027-01-01 | 跨境电商 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 81,283 |
 | 2027-01-01 | 自媒体 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 96,619 |
+| 2027-01-02 | 跨境电商 | [BrowserMCP/mcp](https://github.com/BrowserMCP/mcp) | 7,575 |
+| 2027-01-02 | 自媒体 | [wshobson/agents](https://github.com/wshobson/agents) | 44,331 |
 
 ## 目录结构
 
